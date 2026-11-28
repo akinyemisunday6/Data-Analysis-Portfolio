@@ -1,0 +1,147 @@
+TransactionID,OrderDate,CustomerName,Email,City,Region,Product,Category,Quantity,UnitPrice,Revenue,PaymentMethod
+100000,2025-10-18,Kemi Evans,kemi.evans@examplemail.com,Sheffield,Yorkshire,Pen Set,Stationery,2,899.99,1799.98,Card
+100001,2025-11-08,Chloe Roberts,chloe.roberts@examplemail.com,Manchester,North West,Air Fryer,Appliances,1,499.99,£499.99,Card
+100002,2025-09-26,Quinn Green,quinn.green@examplemail.com,London,London,Headphones,Electronics,2,79.99,159.98,PayPal
+100003,2025-11-07,Noah Chen,noah.chen@examplemail.com,Leeds,Yorkshire,Headphones,Electronics,3,499.99,1499.97,PayPal
+100004,2025-11-23,Ben Singh,ben.singh@examplemail.com,Manchester,North West,Standing Desk,Home Office,1,199.99,199.99,Card
+100005,2025-09-24,Sara Singh,sara.singh@examplemail.com,Sheffield,South East,Laptop,Electronics,2,49.99,99.98,Cash
+100006,2025-10-28,Ben Roberts,ben.roberts@examplemail.com,,West Midlands,Coffee Machine,Appliances,1,899.99,£899.99, PayPal 
+100007,15-Sep-2025,Ethan Roberts,ethan.roberts@examplemail.com,Manchester,North West,Notebook,Stationery,1,19.99,19.99,Bank Transfer
+100008,2025-09-24,Ravi Vaughan,ravi.vaughan@examplemail.com,Birmingham,West Midlands,Headphones,Electronics,2,9.99,19.98,Cash
+100009,2025-11-12,Liam Davis,liam.davis@examplemail.com,Edinburgh,Scotland,Monitor,Electronics,1,9.99,9.99,Card
+100010,2025-11-29,Sara Brown,sara.brown@examplemail.com,Cardiff,Wales,Standing Desk,Home Office,1,14.99,14.99,PayPal
+100011,10/13/2025,Victor Roberts,victor.roberts@examplemail.com,Sheffield,Yorkshire,Keyboard,Electronics,2,49.99,99.98,Bank Transfer
+100012,09/09/2025,Olivia Singh,olivia.singh@examplemail.com,Glasgow,Scotland,Air Fryer,Appliances,1,£899.99,899.99,Bank Transfer
+100013,10-Oct-2025,Hassan Zimmerman,hassan.zimmerman@examplemail.com,Birmingham,West Midlands,Monitor,Electronics,2,19.99,39.98,Cash
+100014,2025-11-08,Chloe Singh,chloe.singh@examplemail.com,Liverpool,North West,Water Bottle,Accessories,1,199.99,199.99,PayPal
+100015,2025-10-19,Kemi Xu,kemi.xu@examplemail.com,Glasgow,Scotland,Coffee Machine,Appliances,1,899.99,£899.99,Card
+100016,2025-09-08,Daniel Quinn,daniel.quinn@examplemail.com,Sheffield,Yorkshire,Office Chair,Home Office,1,79.99,79.99,Bank Transfer
+100017,2025-10-15,Ethan Patel,ethan.patel@examplemail.com,Sheffield,Yorkshire,Laptop,Electronics,1,9.99,9.99,Card
+100018,2025-09-01,Yasmin Roberts,yasmin.roberts@examplemail.com,Cardiff,Wales,Keyboard,Electronics,,14.99,59.96,Bank Transfer
+100019,2025-11-15,Kemi Williams,kemi.williams@examplemail.com,Bristol,South West,Notebook,Stationery,1,79.99,79.99,PayPal
+100020,2025-10-26,Sara Zimmerman,sara.zimmerman@examplemail.com,Glasgow,Scotland,Headphones,Electronics,3,19.99,59.97,Card
+100021,2025-09-07,Isla Patel,isla.patel@examplemail.com,Nottingham,East Midlands,Pen Set,Stationery,2,49.99,99.98,Card
+100022,2025-09-20,Ben Xu,ben.xu@examplemail.com,Nottingham,East Midlands,Coffee Machine,Appliances,2,499.99,999.98,PayPal
+100023,2025-10-31,Jack Williams,jack.williams@examplemail.com,SHEFFIELD,Yorkshire,Pen Set,Stationery,1,49.99,49.99,Bank Transfer
+100024,2025-10-15,Aisha Osei,aisha.osei@examplemail.com, BRISTOL,South West,Office Chair,Home Office,1,29.99,29.99,Card
+100025,2025-11-03,Priya Brown,,Leeds,Yorkshire,Keyboard,Electronics,1,£199.99,199.99,Bank Transfer
+100026,2025-11-09,Ethan Xu,ethan.xu@examplemail.com,Leeds,Yorkshire,Backpack,Accessories,2,9.99,19.98,PayPal
+100027,2025-10-27,Priya Chen,priya.chen@examplemail.com,Birmingham,West Midlands,Smartwatch,Electronics,,9.99,9.99,PayPal
+100028,2025-09-25,Ravi Iqbal,ravi.iqbal@examplemail.com,Birmingham,West Midlands,Mouse,Electronics,1,899.99,899.99, PayPal 
+100029,2025-10-26,Ravi Iqbal,ravi.iqbal@examplemail.com,Nottingham,East Midlands,Backpack,Accessories,1,19.99,£19.99,Bank Transfer
+100030,2025-10-24,Victor Martin,victor.martin@examplemail.com,Leeds,Yorkshire,Office Chair,Home Office,1,79.99,79.99,Card
+100031,2025-11-01,Fatima Evans,fatima.evans@examplemail.com,Leeds,Yorkshire,Pen Set,Stationery,1,899.99,£899.99,Cash
+100032,2025-11-04,Aisha Patel,aisha.patel@examplemail.com,Cardiff,Wales,Office Chair,Home Office,1,9.99,9.99,Bank Transfer
+100033,2025-10-05,Jack Ahmed,,Birmingham,West Midlands,Backpack,Accessories,4,£79.99,319.96,Bank Transfer
+100034,27-Oct-2025,Tariq Singh,tariq.singh@examplemail.com,Bristol,South West,Office Chair,Home Office,1,14.99,14.99,Card
+100035,2025-11-13,Olivia Young,olivia.young@examplemail.com,Belfast,Northern Ireland,Keyboard,Electronics,1,49.99,49.99, PayPal 
+100036,2025-11-18,Maya Martin,maya.martin@examplemail.com,Sheffield,Yorkshire,Headphones,Electronics,1,199.99,199.99,PayPal
+100037,2025-10-09,Uma Martin,uma.martin@examplemail.com,,London,Standing Desk,Home Office,2,19.99,39.98,Card
+100038,2025-09-05,Grace Osei,grace.osei@examplemail.com,Birmingham,West Midlands,Headphones,Electronics,2,29.99,59.98,Bank Transfer
+100039,2025-09-10,Tariq Brown,tariq.brown@examplemail.com,Manchester,North West,Laptop,Electronics,1,£499.99,499.99,Cash
+100040,27-Nov-2025,Ravi Davis,,Bristol,South West,Notebook,Stationery,3,£14.99,44.97,Card
+100041,2025-11-07,Chloe Green,chloe.green@examplemail.com,Cardiff,Wales,Backpack,Accessories,1,14.99,14.99,Cash
+100042,2025-11-12,Uma Iqbal,uma.iqbal@examplemail.com,Bristol,South West,Notebook,Stationery,1,49.99,49.99, Bank Transfer 
+100043,2025-11-23,Priya Davis,priya.davis@examplemail.com,Manchester,North West,Mouse,Electronics,1,14.99,14.99,PayPal
+100044,2025-10-19,Olivia Patel,olivia.patel@examplemail.com,Glasgow,Scotland,Coffee Machine,Appliances,1,9.99,9.99,Card
+100045,2025-09-02,Ethan Davis,ethan.davis@examplemail.com,Nottingham,East Midlands,Air Fryer,Appliances,2,9.99,19.98,Bank Transfer
+100046,2025-11-04,Priya Williams,priya.williams@examplemail.com,Birmingham,West Midlands,Water Bottle,Accessories,2,14.99,29.98,Card
+100047,2025-09-17,Grace Quinn,grace.quinn@examplemail.com,Bristol,South West,Office Chair,Home Office,1,14.99,14.99,Card
+100048,2025-10-02,Yasmin Quinn,yasmin.quinn@examplemail.com,Liverpool,North West,Pen Set,Stationery,3,499.99,"£1,499.97",Card
+100049,2025-10-15,Wendy Iqbal,wendy.iqbal@examplemail.com,Edinburgh,Scotland,Air Fryer,Appliances,1,49.99,49.99,Cash
+100050,2025-11-11,Liam Young,liam.young@examplemail.com,Leeds,Yorkshire,Water Bottle,Accessories,1,49.99,49.99, Bank Transfer 
+100051,2025-09-24,Uma Hughes,uma.hughes@examplemail.com,Cardiff,Wales,Keyboard,Electronics,1,19.99,19.99,Cash
+100052,2025-09-11,Zoe Hughes,zoe.hughes@examplemail.com,Sheffield,Yorkshire,Monitor,Electronics,3,19.99,59.97,Cash
+100053,2025-10-06,Grace Quinn,grace.quinn@examplemail.com,,Scotland,Air Fryer,Appliances,3,19.99,59.97,Card
+100054,2025-11-04,Aisha Zimmerman,aisha.zimmerman@examplemail.com,Liverpool,North West,Smartwatch,Electronics,1,199.99,£199.99,Bank Transfer
+100055,2025-11-01,Grace Williams,grace.williams@examplemail.com,Cardiff,Wales,Air Fryer,Appliances,1,129.99,129.99,PayPal
+100056,08-Sep-2025,Zoe Xu,zoe.xu@examplemail.com,Bristol,South West,Air Fryer,Appliances,1,9.99,9.99,Card
+100057,2025-09-24,Hassan Davis,hassan.davis@examplemail.com,Leeds,Yorkshire,Smartwatch,Electronics,2,49.99,£99.98,Cash
+100058,2025-09-22,Kemi Green,kemi.green@examplemail.com,Glasgow,Scotland,Notebook,Stationery,2,19.99,39.98,Card
+100059,2025-10-06,Priya Usman,priya.usman@examplemail.com,Bristol,South West,Keyboard,Electronics,2,£499.99,999.98,Card
+100060,11/07/2025,Victor Davis,victor.davis@examplemail.com,Sheffield,Yorkshire,Keyboard,Electronics,1,£199.99,199.99,Cash
+100061,2025-09-20,Priya Foster,priya.foster@examplemail.com,Sheffield,Yorkshire,Keyboard,Electronics,1,79.99,79.99,Bank Transfer
+100062,2025-09-28,Chloe Zimmerman,chloe.zimmerman@examplemail.com,Nottingham,East Midlands,Backpack,Accessories,1,899.99,899.99,PayPal
+100063,2025-09-05,Maya Xu,maya.xu@examplemail.com,Manchester,North West,Monitor,Electronics,1,199.99,199.99,Cash
+100064,2025-09-20,Fatima Evans,fatima.evans@examplemail.com,London,London,Office Chair,Home Office,1,19.99,19.99,PayPal
+100065,2025-10-04,Zoe Usman,zoe.usman@examplemail.com,Birmingham,West Midlands,Notebook,Stationery,2,14.99,29.98, PayPal 
+100066,2025-10-01,Victor Lewis,victor.lewis@examplemail.com,Birmingham,West Midlands,Water Bottle,Accessories,2,29.99,59.98,Cash
+100067,2025-10-28,Aisha Ahmed,aisha.ahmed@examplemail.com,Nottingham,East Midlands,Pen Set,Stationery,2,9.99,19.98,Card
+100068,2025-11-13,Quinn Xu,quinn.xu@examplemail.com,Birmingham,West Midlands,Backpack,Accessories,1,129.99,129.99,Cash
+100069,2025-11-21,Grace Ahmed,grace.ahmed@examplemail.com,LIVERPOOL  ,North West,Standing Desk,Home Office,2,49.99,99.98,Bank Transfer
+100070,2025-10-02,Quinn Hughes,quinn.hughes@examplemail.com,Cardiff,Wales,Air Fryer,Appliances,3,19.99,£59.97,Bank Transfer
+100071,2025-09-03,Ravi Nguyen,ravi.nguyen@examplemail.com,Birmingham,West Midlands,Laptop,Electronics,2,49.99,99.98,Bank Transfer
+100072,2025-11-23,Olivia Vaughan,olivia.vaughan@examplemail.com,,Wales,Mouse,Electronics,1,199.99,199.99,PayPal
+100073,2025-10-21,Quinn Evans,quinn.evans@examplemail.com,Edinburgh,South East,Office Chair,Home Office,,79.99,159.98,Card
+100074,2025-09-19,Olivia Young,olivia.young@examplemail.com,Birmingham,West Midlands,Notebook,Stationery,1,199.99,199.99, Card 
+100075,2025-09-22,Yasmin Zimmerman,yasmin.zimmerman@examplemail.com,Birmingham,West Midlands,Office Chair,Home Office,1,£19.99,19.99,Cash
+100076,2025-11-07,Priya Taylor,,Nottingham,East Midlands,Headphones,Electronics,1,14.99,14.99,Card
+100077,2025-11-15,Kemi Vaughan,kemi.vaughan@examplemail.com,Edinburgh,Scotland,Water Bottle,Accessories,1,49.99,49.99,PayPal
+100078,2025-10-29,Zoe Young,zoe.young@examplemail.com,Manchester,North West,Water Bottle,Accessories,1,£19.99,£19.99,Card
+100079,2025-10-18,Hassan Green,hassan.green@examplemail.com,Liverpool,North West,Laptop,Electronics,1,14.99,14.99,Card
+100080,2025-09-17,Quinn Osei,quinn.osei@examplemail.com,Edinburgh,Scotland,Laptop,Electronics,1,9.99,9.99,Card
+100081,2025-09-13,Olivia Khan,olivia.khan@examplemail.com,Cardiff,North East,Water Bottle,Accessories,3,499.99,"£1,499.97",Cash
+100082,2025-09-10,Wendy Iqbal,wendy.iqbal@examplemail.com,Glasgow,Scotland,Water Bottle,Accessories,1,19.99,19.99,PayPal
+100083,2025-11-16,Quinn Hughes,quinn.hughes@examplemail.com,NOTTINGHAM  ,East Midlands,Water Bottle,Accessories,2,9.99,19.98,Bank Transfer
+100084,2025-11-07,Ravi Green,ravi.green@examplemail.com,Glasgow,Scotland,Office Chair,Home Office,1,£14.99,14.99,PayPal
+100085,2025-09-15,Daniel Martin,daniel.martin@examplemail.com,Glasgow,Scotland,Air Fryer,Appliances,1,129.99,£129.99,Card
+100086,2025-09-21,Victor Hughes,victor.hughes@examplemail.com,SHEFFIELD  ,Yorkshire,Headphones,Electronics,3,29.99,89.97,Cash
+100087,2025-10-24,Victor Johnson,victor.johnson@examplemail.com,Manchester,North West,Keyboard,Electronics,1,49.99,49.99,Cash
+100088,2025-09-16,Wendy Usman,wendy.usman@examplemail.com,,Northern Ireland,Air Fryer,Appliances,2,499.99,999.98,Cash
+100089,30/10/2025,Isla Evans,isla.evans@examplemail.com,,Scotland,Standing Desk,Home Office,2,49.99,99.98,Card
+100090,2025-10-06,Maya Patel,maya.patel@examplemail.com,Birmingham,West Midlands,Pen Set,Stationery,1,9.99,9.99,Cash
+100091,19/10/2025,Fatima Williams,fatima.williams@examplemail.com,Sheffield,Yorkshire,Water Bottle,Accessories,1,19.99,19.99,PayPal
+100092,2025-09-05,Kemi Nguyen,kemi.nguyen@examplemail.com,Leeds,Yorkshire,Air Fryer,Appliances,1,29.99,29.99,Bank Transfer
+100093,14/10/2025,Chloe Xu,chloe.xu@examplemail.com,Bristol,South West,Laptop,Electronics,1,79.99,79.99,Bank Transfer
+100094,2025-11-12,Ravi Osei,,Glasgow,Scotland,Monitor,Electronics,1,129.99,£129.99,Card
+100095,2025-10-25,Maya Khan,maya.khan@examplemail.com,Edinburgh,Scotland,Notebook,Stationery,2,899.99,1799.98,Bank Transfer
+100096,2025-10-14,Quinn Chen,quinn.chen@examplemail.com,Manchester,North West,Keyboard,Electronics,2,19.99,39.98,Cash
+100097,2025-11-27,Daniel Chen,daniel.chen@examplemail.com,Liverpool,South East,Coffee Machine,Appliances,1,79.99,79.99,Card
+100098,2025-11-17,Yasmin Foster,yasmin.foster@examplemail.com,LIVERPOOL  ,North West,Keyboard,Electronics,1,29.99,29.99,Cash
+100099,2025-10-21,Noah Vaughan,noah.vaughan@examplemail.com,Liverpool,North West,Backpack,Accessories,1,129.99,129.99,Cash
+100100,2025-10-10,Ravi Quinn,ravi.quinn@examplemail.com,Cardiff,Wales,Smartwatch,Electronics,1,49.99,49.99,Bank Transfer
+100101,2025-09-04,Chloe Iqbal,chloe.iqbal@examplemail.com,London,London,Keyboard,Electronics,1,79.99,79.99,Cash
+100102,2025-09-30,Noah Chen,noah.chen@examplemail.com,,North West,Laptop,Electronics,1,199.99,199.99,Card
+100103,13-Sep-2025,Zoe Iqbal,zoe.iqbal@examplemail.com,Manchester,North West,Notebook,Stationery,2,79.99,159.98,Cash
+100104,2025-11-16,Chloe Iqbal,chloe.iqbal@examplemail.com,Manchester,North West,Smartwatch,Electronics,3,£899.99,2699.97,Card
+100105,2025-11-19,Kemi Roberts,kemi.roberts@examplemail.com,Sheffield,Yorkshire,Coffee Machine,Appliances,1,£19.99,19.99,Cash
+100106,30-Sep-2025,Ben Quinn,ben.quinn@examplemail.com,Nottingham,East Midlands,Standing Desk,Home Office,1,29.99,29.99,Card
+100107,2025-09-09,Fatima Iqbal,fatima.iqbal@examplemail.com, LONDON ,London,Office Chair,Home Office,1,£199.99,199.99,Cash
+100108,2025-10-25,Jack Usman,jack.usman@examplemail.com,Liverpool,North West,Water Bottle,Accessories,1,9.99,9.99,Cash
+100109,2025-10-09,Jack Osei,jack.osei@examplemail.com,Edinburgh,Scotland,Pen Set,Stationery,1,499.99,499.99,Cash
+100110,2025-11-10,Isla Lewis,isla.lewis@examplemail.com,London,London,Coffee Machine,Appliances,1,49.99,49.99,Card
+100111,2025-09-22,Aisha Ahmed,aisha.ahmed@examplemail.com,Nottingham,East Midlands,Water Bottle,Accessories,1,14.99,£14.99,Cash
+100112,2025-10-15,Quinn Patel,quinn.patel@examplemail.com,Leeds,Yorkshire,Smartwatch,Electronics,1,899.99,899.99,Card
+100113,2025-09-08,Victor Usman,victor.usman@examplemail.com,Sheffield,Yorkshire,Pen Set,Stationery,1,14.99,14.99,PayPal
+100114,2025-11-21,Ravi Martin,ravi.martin@examplemail.com,Edinburgh,Scotland,Coffee Machine,Appliances,1,129.99,129.99,Cash
+100115,2025-11-09,Hassan Khan,,Leeds,Yorkshire,Mouse,Electronics,3,£9.99,29.97,Cash
+100116,2025-10-23,Maya Lewis,maya.lewis@examplemail.com,London,London,Mouse,Electronics,2,49.99,99.98,Cash
+100117,2025-10-12,Aisha Chen,aisha.chen@examplemail.com,Belfast,Northern Ireland,Monitor,Electronics,1,9.99,9.99,Bank Transfer
+100118,2025-09-30,Noah Foster,noah.foster@examplemail.com,London,London,Headphones,Electronics,1,29.99,29.99, PayPal 
+100119,2025-09-27,Quinn Vaughan,quinn.vaughan@examplemail.com,Liverpool,North West,Notebook,Stationery,2,899.99,1799.98,Cash
+100120,2025-11-04,Wendy Johnson,wendy.johnson@examplemail.com,London,London,Smartwatch,Electronics,1,129.99,£129.99,Cash
+100121,2025-11-02,Fatima Iqbal,fatima.iqbal@examplemail.com,Glasgow,Scotland,Laptop,Electronics,1,129.99,129.99, Bank Transfer 
+100122,2025-11-26,Liam Khan,liam.khan@examplemail.com,Edinburgh,Scotland,Air Fryer,Appliances,2,29.99,59.98,Cash
+100123,2025-09-13,Ben Johnson,ben.johnson@examplemail.com,Leeds,Yorkshire,Air Fryer,Appliances,,79.99,159.98,Cash
+100124,2025-09-07,Aisha Khan,aisha.khan@examplemail.com,Sheffield,Midlands,Headphones,Electronics,1,49.99,49.99,PayPal
+100125,2025-10-05,Isla Quinn,isla.quinn@examplemail.com,Belfast,Northern Ireland,Standing Desk,Home Office,1,199.99,199.99,Cash
+100126,2025-10-30,Quinn Young,quinn.young@examplemail.com,London,London,Headphones,Electronics,1,499.99,499.99,Bank Transfer
+100127,2025-09-18,Chloe Evans,chloe.evans@examplemail.com,Sheffield,Yorkshire,Notebook,Stationery,2,14.99,29.98,Card
+100128,2025-09-06,Maya Ahmed,maya.ahmed@examplemail.com,Liverpool,North West,Coffee Machine,Appliances,1,129.99,129.99,Cash
+100129,2025-11-19,Chloe Singh,chloe.singh@examplemail.com, EDINBURGH  ,Midlands,Mouse,Electronics,1,49.99,49.99,Cash
+100130,2025-10-20,Victor Williams,victor.williams@examplemail.com,Cardiff,Wales,Backpack,Accessories,1,29.99,29.99,Bank Transfer
+100131,2025-10-25,Xavier Patel,xavier.patel@examplemail.com,Birmingham,West Midlands,Coffee Machine,Appliances,1,£49.99,49.99,Cash
+100132,2025-11-16,Ben Williams,ben.williams@examplemail.com,EDINBURGH  ,Scotland,Pen Set,Stationery,,£499.99,1499.97,PayPal
+100133,25/10/2025,Xavier Williams,xavier.williams@examplemail.com,EDINBURGH  ,Scotland,Office Chair,Home Office,1,9.99,9.99,Card
+100134,2025-10-18,Victor Singh,victor.singh@examplemail.com,Nottingham,East Midlands,Pen Set,Stationery,1,79.99,79.99,Cash
+100135,2025-10-08,Chloe Ahmed,chloe.ahmed@examplemail.com,London,London,Office Chair,Home Office,2,79.99,159.98,Bank Transfer
+100136,2025-11-13,Daniel Martin,daniel.martin@examplemail.com,,Scotland,Water Bottle,Accessories,1,14.99,14.99, Card 
+100137,2025-11-27,Uma Ahmed,uma.ahmed@examplemail.com,Belfast,Northern Ireland,Water Bottle,Accessories,1,79.99,79.99,Cash
+100138,2025-09-22,Priya Iqbal,priya.iqbal@examplemail.com,London,London,Smartwatch,Electronics,1,499.99,499.99,Card
+100139,2025-09-05,Xavier Quinn,xavier.quinn@examplemail.com,EDINBURGH  ,Scotland,Headphones,Electronics,2,49.99,99.98,Card
+100081,2025-09-13,Olivia Khan,olivia.khan@examplemail.com,Cardiff,Wales,Water Bottle,Accessories,3,499.99,1499.97,Cash
+100107,2025-09-09,Fatima Iqbal,fatima.iqbal@examplemail.com,London,London,Office Chair,Home Office,1,199.99,199.99,Cash
+100128,2025-09-06,Maya Ahmed,maya.ahmed@examplemail.com, LIVERPOOL  ,North West,Coffee Machine,Appliances,1,129.99,£129.99,Cash
+100016,2025-09-08,Daniel Quinn,daniel.quinn@examplemail.com,Sheffield,Yorkshire,Office Chair,Home Office,1,79.99,79.99,Bank Transfer
+100125,2025-10-05,Isla Quinn,isla.quinn@examplemail.com,Belfast,Northern Ireland,Standing Desk,Home Office,1,199.99,199.99,Cash
+100053,2025-10-06,Grace Quinn,grace.quinn@examplemail.com,Glasgow,Scotland,Air Fryer,Appliances,3,19.99,59.97,Card
