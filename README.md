@@ -1,4 +1,4 @@
-# Hi there, I'm Dr. Vivian Edema 👋
+# Hi there, I'm Sunday Akinyemi
 
 ## Data Analyst | Business Intelligence Analyst | Data Analytics Instructor | Machine Learning Enthusiast
 
